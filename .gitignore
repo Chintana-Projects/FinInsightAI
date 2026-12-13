@@ -1,0 +1,10 @@
+node_modules/
+frontend/node_modules/
+.venv/
+venv/
+.env
+__pycache__/
+*.pyc
+datasets/
+reports/
+dist/
